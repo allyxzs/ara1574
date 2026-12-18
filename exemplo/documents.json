@@ -1,0 +1,46 @@
+{
+  "items": [
+    {
+      "name": "Passport valid 2 years",
+      "kind": "identity",
+      "level": 5,
+      "status": "ready",
+      "evidence": 2
+    },
+    {
+      "name": "Residence permit renewal form",
+      "kind": "residence",
+      "level": 5,
+      "status": "pending",
+      "evidence": 1
+    },
+    {
+      "name": "Work contract copy",
+      "kind": "work",
+      "level": 4,
+      "status": "ready",
+      "evidence": 3
+    },
+    {
+      "name": "Birth certificate translation",
+      "kind": "family",
+      "level": 4,
+      "status": "missing",
+      "evidence": 0
+    },
+    {
+      "name": "Proof of address",
+      "kind": "residence",
+      "level": 3,
+      "status": "ready",
+      "evidence": 2
+    },
+    {
+      "name": "Travel insurance policy",
+      "kind": "travel",
+      "level": 2,
+      "status": "missing",
+      "evidence": 0
+    }
+  ]
+}
